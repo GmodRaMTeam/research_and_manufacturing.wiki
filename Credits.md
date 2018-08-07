@@ -21,7 +21,11 @@
         There won't be any updates or new packs."
 
     And Code was non-functional as it existed.
-#### Valve/Possible 3rd Party Modeler
+#### ~Valve/Possible 3rd Party Modeler~ 
+#### [Captain Charles](https://forum.facepunch.com/u/jdlr/Captain-Charles/), Shotgunguy49, CrazyChcken
+
+[Half-Life:Source HD Ported Models](https://forum.facepunch.com//f/fbx/qlmq/Goldsource-to-Source-model-porting-thread/1/)
+
     For:
         - HL1 Gluon Gun model (weapon_egon)
         - HL1 Gauss Gun model (weapon_gauss)
@@ -30,5 +34,5 @@
         - HL1 Grenade model (weapon_grenade)
         - Associated viewmodels/worldmodels/textures/materials
     The associated assets are not my content, and were distributed with the code for said weapons. I'm assuming the author had   
-    permission to use them or they are re-makes. If this is not the case I will gladly remove these assets and require HL:S for this 
+    permission to use them and that they are open-source. If this is not the case I will gladly remove these assets and require HL:S for this 
     content

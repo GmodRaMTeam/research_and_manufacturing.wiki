@@ -8,7 +8,9 @@
 ### For Windows
 
 2. Unzip it to `C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\gamemodes\`
+3. If necessary remove release/branch tag (Folder should be named `research_and_manufacturing`)
 
 ### For Mac OSX
 
 2. Unzip it to `~/Library/Application\ Support/Steam/steamapps/common/GarrysMod/garrysmod/gamemodes/`
+3. If necessary remove release/branch tag (Folder should be named `research_and_manufacturing`)

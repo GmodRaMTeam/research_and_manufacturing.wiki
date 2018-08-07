@@ -36,3 +36,105 @@
     The associated assets are not my content, and were distributed with the code for said weapons. I'm assuming the author had   
     permission to use them and that they are open-source. If this is not the case I will gladly remove these assets and require HL:S for this 
     content
+
+##### [The Half-Life Improvement Team](http://hl-improvement.com/forums/hlshd/) credited by Captain Charles
+
+* Shotgunguy49 
+* CrazyChcken 
+* Silverlan 
+* i_speel_good 
+* chimpvanze 
+* Romka 
+* mama0 
+* strelok900 
+* bossbob88 
+* The Painkilla 
+* Creme 
+* Antonidos 
+* Demin 
+* Sproily 
+* xVox-Bloodstonex 
+* t3hH4wK 
+* DiamonD MeteoR 
+* Aluqah 
+* wonrz 
+* renard_01 
+* Teh Frohwner 
+* HIT team 
+* Minuit
+* Renard
+* YourEvilTwin
+* Lexi
+* Besli
+* Ambient.Impact.
+* Gaming Lord
+* Gman
+* Quad
+* Red Slug
+* Editor321
+* Toadie
+* Tony_freeman
+* killer12137
+* Marphy Black
+* fat_al
+* Slainmaster
+* Android
+* JeffySan
+* Superpele
+* Jake0Hagan
+* Stone
+* Ultraman
+* me_ju87
+* End of Days
+* SaxonSwine
+* Nige111
+* Laygos
+* Rimrook
+* ruM
+* pip-boy_2000
+* killaz646 (Aydin)
+* Preda
+* Pyroclasm
+* Werewolf
+* Sergeant Kelly
+* RapidH
+* wtfirish
+* Cpl. Slider101
+* MusicallyInspired
+* Gavre Ladders
+* Redux Team
+* Natural Selection Team
+* Worldcraft Dude
+* AishaCatGirl
+* Ghoul (BB)
+* RavenGT
+* Liquidator
+* Kyler Adams
+* Broadus
+* MoveIn! Team
+* Novarain
+* Gravewrecker
+* Paranioa Team
+* Assault Unit #968
+* Water Phoenix
+* Weavile
+* Coozins
+* Mischief
+* Napolean
+* Taehl
+* TehSnake
+* Nemesis50
+* LabCup
+* ABYSS 25
+* The-No0n3
+* Lt. JC
+* Pete
+* Stoke
+* Frostbite
+* OoPpEe
+* DoneToDeath
+* Jennifer!!
+* Stone33
+* MasterJoe
+* DiamonD
+* Spriter-San

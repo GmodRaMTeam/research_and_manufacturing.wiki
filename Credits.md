@@ -1,3 +1,5 @@
+### Garrysmod.org/Un-credited Modeler:
+ - (Gib Models)[https://garrysmods.org/download/12498/human-gibs]
 ### Modelers from Gamebannana (Will grab a list of specifics soon)
  - All the replacement models/sounds/textures for the default HL2 weapons
 #### Bob (Murderthon9000)

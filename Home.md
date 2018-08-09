@@ -4,7 +4,7 @@ Welcome to the R&M wiki!
 
 Test Server IP: `192.223.25.217:27015`
 
-Discord: https://discord.gg/MHkDB5U
+Discord: https://discord.gg/5Hq9sHx
 
 Basic Map Run Through/Gameplay feature showcase: https://youtu.be/LE63_uDXeDc
 
